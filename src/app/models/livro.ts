@@ -1,0 +1,2 @@
+export interface Livro {number:number;title:string;releaseDate:string;cover:string;description?:string;pages?:number;originalTitle?:string;index?:number}
+export interface LivroExibicao extends Livro {anoPublicacao:string}
